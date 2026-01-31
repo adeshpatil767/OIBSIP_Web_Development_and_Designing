@@ -1,0 +1,272 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background-color: #3da3e7;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: white;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+}
+
+.navbar ul li {
+    margin-left: 20px;
+}
+
+.navbar ul li a {
+    color: rgb(245, 241, 241);
+    text-decoration: none;
+}
+
+/* Hero */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 140px 40px 60px;
+    background-color: #f5fbff;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    color: #3da3e7;
+}
+
+.hero-text p {
+    margin: 15px 0;
+}
+/* Hero Image – White Card Style */
+.hero-image img {
+    width: 420px;
+    border-radius: 18px;
+    border: 10px solid white;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.2);
+}
+
+.btn {
+    background-color: #3da3e7;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.hero-image img {
+    transition: transform 0.3s ease;
+}
+
+.hero-image img:hover {
+    transform: scale(1.03);
+}
+
+
+/* Destinations */
+.destinations {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.destination-cards {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 250px;
+    margin: 15px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 10px 0;
+}
+
+/* Packages */
+.packages {
+    background-color: #f4f9fc;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.package-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.package {
+    background: white;
+    padding: 25px;
+    width: 250px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+/* Contact */
+.contact {
+    padding: 80px 20px;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.contact-image img {
+    width: 350px;
+}
+
+.contact-form {
+    width: 400px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+}
+
+.contact-form button {
+    background-color: #3da3e7;
+    color: white;
+    padding: 12px;
+    width: 100%;
+    border: none;
+}
+
+/* Footer */
+.footer {
+    background-color: #3da3e7;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero, .contact-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-image img,
+    .contact-image img {
+        width: 300px;
+        margin-top: 20px;
+    }
+/* Destination Cards – White Image Border Style */
+.card {
+    text-decoration: none;
+    color: #333;
+    background: white;
+    width: 250px;
+    padding: 15px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 6px solid white;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+    margin-top: 12px;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* Popup Background */
+.popup {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.65);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 500;
+}
+
+.popup:target {
+    display: flex;
+}
+
+/* Popup Content */
+.popup-content {
+    background: white;
+    padding: 25px;
+    width: 420px;
+    border-radius: 16px;
+    text-align: center;
+    animation: zoomIn 0.35s ease;
+}
+
+.popup-content img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+/* Close Button */
+.close {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    font-size: 30px;
+    color: black;
+    text-decoration: none;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .hero-image img {
+        width: 300px;
+        margin-top: 25px;
+    }
+}
+
+
+
+}
